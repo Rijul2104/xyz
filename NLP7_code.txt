@@ -1,0 +1,19 @@
+--- Code Cell 1 ---
+import nltk
+from nltk.tokenize import word_tokenize
+from nltk.util import ngrams
+
+--- Code Cell 2 ---
+sentence = "I love machine learning"
+words = word_tokenize(sentence)
+
+print("Words:", words)
+
+--- Code Cell 3 ---
+#N-Gram model
+for n in range(1, 4):
+    n_gram = list(ngrams(words, n))
+    print(n, "-Gram:", n_gram)
+
+--- Code Cell 4 ---
+

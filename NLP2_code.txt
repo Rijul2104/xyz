@@ -1,0 +1,15 @@
+--- Code Cell 1 ---
+root=input("Enter a word :")
+add=input("Add :")
+delete=input("Delete :")
+result=root
+result=result+add
+if delete!=" ":
+    result=root[:-len(delete)]
+print("Root word is :",root)
+print("Add :",add)
+print("Delete :",delete)
+print("result :",result)
+
+--- Code Cell 2 ---
+

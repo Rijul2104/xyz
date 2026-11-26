@@ -1,0 +1,11 @@
+--- Code Cell 1 ---
+word="Playing"
+if word.endswith("ing"):
+    root=word[:-3]
+    suffix="ing"
+print("Original Word :",word)
+print("Root word :",root)
+print("suffix :",suffix)
+
+--- Code Cell 2 ---
+

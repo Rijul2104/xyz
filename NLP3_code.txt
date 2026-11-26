@@ -1,0 +1,18 @@
+--- Code Cell 1 ---
+!pip install nltk
+
+--- Code Cell 2 ---
+import nltk
+nltk.download('punkt')
+nltk.download('averaged_perceptron_tagger')
+from nltk.tokenize import word_tokenize
+from nltk import pos_tag
+
+--- Code Cell 3 ---
+sentence="The boy is playing football"
+words=word_tokenize(sentence)
+tags=pos_tag(words)
+print(tags)
+
+--- Code Cell 4 ---
+
