@@ -1,0 +1,95 @@
+1. Stop words
+Very common words like "the", "is", "and", "in" that carry little meaning. They are removed during preprocessing to reduce noise and data size.
+
+2. Tokenization and its types
+Splitting text into smaller units called tokens.
+
+Word tokenization: "I love NLP" → ["I", "love", "NLP"]
+Sentence tokenization: splits text into sentences
+Character tokenization: splits into characters
+Subword tokenization: "playing" → "play" + "ing" (used in BERT/GPT)
+
+3. Lemmatization
+Reduces a word to its valid dictionary form using vocabulary and grammar. Example: running → run, better → good, studies → study.
+
+4. NLP pipeline (important)
+The sequence of steps to turn raw text into a useful result:
+
+Data collection
+Text cleaning (lowercase, remove punctuation and special characters)
+Tokenization
+Stop word removal
+Stemming / lemmatization
+Feature extraction (BoW, TF-IDF, Word2Vec)
+Model building (classification, sentiment analysis, etc.)
+Evaluation and deployment
+
+5. Vector
+An ordered list of numbers that represents text so machines can process it. Example: BoW vector [1, 0, 2, 1], or a Word2Vec embedding [0.21, -0.45, 0.78].
+
+6. Morphology
+Study of word structure and how words are built from morphemes (root, prefix, suffix). Example: unhappiness = un + happy + ness.
+
+Inflectional: changes form, not class (play → played)
+Derivational: creates a new word (happy → happiness)
+
+7. TF-IDF
+Measures how important a word is to a document in a collection.
+
+TF = word count in document / total words in document
+IDF = log(total documents / documents containing the word)
+TF-IDF = TF × IDF
+
+Common words get low scores, and words frequent in one document but rare overall get high scores.
+
+8. Stemming (important)
+Cuts suffixes using simple rules to get the stem. The result may not be a real word. Example: playing, played → play; studies → studi.
+
+Stemming is rule-based and faster, but can give non-words.
+Lemmatization is dictionary-based and slower, but always gives valid words.
+
+9. Synonyms and antonyms
+
+Synonyms: similar meaning (big, large, huge)
+Antonyms: opposite meaning (hot ↔ cold)
+
+Found using WordNet in NLTK.
+
+10. Lemma
+The base dictionary form of a word. "ran", "runs" and "running" all have the lemma "run". In WordNet, a lemma is a word entry inside a synset.
+
+11. N-grams
+A sequence of n consecutive words. For "I love machine learning":
+
+Unigram (n=1): I, love, machine, learning
+Bigram (n=2): (I love), (love machine), (machine learning)
+Trigram (n=3): (I love machine), (love machine learning)
+
+The difference is the number of words grouped. A larger n gives more context but sparser data. Uses: autocomplete, spell check, language models.
+
+12. spaCy (practical 9)
+A fast, open-source Python library for advanced NLP with pretrained models. It supports tokenization, POS tagging, lemmatization, dependency parsing and NER. In the practical: nlp = spacy.load("en_core_web_sm"), doc = nlp(text), doc.ents.
+
+13. Entity recognition (NER)
+Finds and classifies real-world entities in text into categories.
+
+Sundar Pichai → PERSON
+Google → ORG
+Chennai → GPE (city/country/state)
+
+Q36. What is NLP and its applications?
+It is the field of AI that enables computers to understand and generate human language. Applications include chatbots, translation, sentiment analysis and search engines.
+
+Q37. What is a corpus?
+It is a large collection of text used for training or analysis.
+
+Q38. What are stop words?
+They are very common words ("the", "is", "and") that are often removed because they carry little meaning.
+
+Q39. What is the NLP pipeline?
+Text collection → preprocessing (tokenization, stop-word removal, stemming) → feature extraction (BoW, TF-IDF, embeddings) → model → evaluation.
+
+Q40. Why convert text to numbers?
+Machine learning models work only on numerical input.
+
+If you want, I can turn these into a PDF or Word file for easy revision.
